@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription access control</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <form>
+        <h1>Subscription access control</h1>
+        <label for=""></label>
+        <input id="" type="number" placeholder="$">
+
+        <label for="isPaid">Is a paid user?</label>
+        <select name="isPaid" id="isPaid">
+            <option value="true">Yes</option>
+            <option value="false">No</option>
+        </select>
+
+        <label for="plans">What plam do you have?</label>
+        <select name="Plans" id="plans">
+            <option value="premium">premium</option>
+            <option value="basic">basic</option>
+        </select>
+        <button type="button" onclick="subscriptionAccess()">Calculate</button>
+        <p id="subscriptionAccess"></p>
+    </form>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
